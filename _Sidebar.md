@@ -1,2 +1,2 @@
-[Distribution README](https://raw.githubusercontent.com/perexg/satip-axe/master/dist/README.md)
-[Minisatip README](https://raw.githubusercontent.com/perexg/satip-axe/master/dist/minisatip.md)
+[Distribution README](https://raw.githubusercontent.com/perexg/satip-axe/master/dist/)
+[Minisatip README](https://github.com/perexg/satip-axe/blob/master/dist/minisatip.md)
